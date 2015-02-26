@@ -1,1 +1,3 @@
-Welcome to the ciclop wiki!
+Ciclop 3D Scanner
+
+[[/images/ciclop.png]]
