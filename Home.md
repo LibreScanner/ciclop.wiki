@@ -7,7 +7,7 @@
 __Ciclop__ is an Open Source 3D Laser Scanner with a rotative platform.
 
 | ![][documentation] | ![][community] | ![][faq] | ![][contact] |
-|:------------------:|:-------------:|:--------:|:------------:|
+|:------------------:|:--------------:|:--------:|:------------:|
 | [[Documentation]]  | [[Community]]  | [[FAQ]]  | [[Contact]]  |
 
 [bq]: https://raw.githubusercontent.com/wiki/bq/ciclop/images/bq-human-right-technology.png
