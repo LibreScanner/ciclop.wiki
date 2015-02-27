@@ -1,3 +1,3 @@
-Ciclop 3D Scanner
+# Ciclop 3D Scanner
 
-[[/images/ciclop.png]]
+![](https://raw.githubusercontent.com/wiki/bq/ciclop/images/ciclop.png)
