@@ -1,4 +1,4 @@
-__Ciclop__ is a open source 3D laser scanner with a rotative platform. It has been developed from scratch by bq, and now it has been released to the community, under [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
+__Ciclop__ is an open source 3D laser scanner with a rotative platform. It has been developed from scratch by bq, and now it has been released to the community, under [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
 
 This 3D Scanner is composed by a structure of 3D printed parts and screws, a web cam, two line lasers and a turnable platform with a stepper motor. You can find all the sources on [GitHub](https://github.com/bq/ciclop).
 
