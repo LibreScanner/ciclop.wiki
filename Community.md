@@ -8,6 +8,7 @@ Anyone can make contributions and publish it on this area:
 Simple electronics module adaptor to retrofit into the pololu stepper driver sockets. Capable of driving 2 lasers up to 200mA. Your controller's 5V regulator must be able to source the laser current needs.
 [laserlolu]: https://raw.githubusercontent.com/wiki/bq/ciclop/images/electronics/laserlolu_SMD.png
 ![laserlolu SMD](https://bitbucket.org/repo/pj4EX6/images/3195761120-laserlolu%20SMD.png)
+
 Sources on [bitbucket repo](https://bitbucket.org/fmalpartida/laserlolu.)
 
 * Share your work! ;)
