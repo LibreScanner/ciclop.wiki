@@ -4,7 +4,12 @@ Anyone can make contributions and publish it on this area:
 
 ## Contributions
 
-* Share your work! ;)
+### laserlolu
+Simple electronics module adaptor to retrofit into the pololu stepper driver sockets and driver 2 lasers up to 200mA.
+[laserlolu]: https://raw.githubusercontent.com/wiki/bq/ciclop/images/electronics/laserlolu_SMD.png
+Sources on [bitbucket]: (https://bitbucket.org/fmalpartida/laserlolu).
+
+* Share your work! ;)![laserlolu SMD](https://bitbucket.org/repo/pj4EX6/images/3195761120-laserlolu%20SMD.png)
 * ...
 
 ## FreeCAD migration
