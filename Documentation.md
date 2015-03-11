@@ -18,7 +18,7 @@ Related to this device, Horus, a complete desktop application for 3D scanning, h
 
 ## Videos
 
-(coming soon)
+[![Ciclop - Building Instructions](http://img.youtube.com/vi/VYQuiM_4nls/0.jpg)](http://www.youtube.com/watch?v=VYQuiM_4nls)
 
 ## Product
 
