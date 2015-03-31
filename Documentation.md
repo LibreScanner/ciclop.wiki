@@ -11,15 +11,12 @@ Related to this device, Horus, a complete desktop application for 3D scanning, h
 * [Electronics](http://diwo.bq.com/en/zum-scan-released/)  [[es](http://diwo.bq.com/zum-scan-released/)]
 * [Firmware](http://diwo.bq.com/en/horus-fw-released/)  [[es](http://diwo.bq.com/horus-fw-released/)]
 * [Software](http://diwo.bq.com/en/horus-released/)  [[es](http://diwo.bq.com/horus-released/)]
+* [Documentation](http://diwo.bq.com/en/documentation-ciclop-and-horus/) [[es](http://diwo.bq.com/documentation-ciclop-and-horus/)]
 
-## Tutorials
+## Product
 
-(coming soon)
+* **[Ciclop Kit](http://www.bq.com/gb/products/ciclop.html) [[es](http://www.bq.com/es/productos/ciclop.html)]**
 
 ## Videos
 
 [![Ciclop - Building Instructions](http://img.youtube.com/vi/VYQuiM_4nls/0.jpg)](http://www.youtube.com/watch?v=VYQuiM_4nls)
-
-## Product
-
-(coming soon)
