@@ -9,8 +9,9 @@ Simple electronics module adaptor to retrofit into the pololu stepper driver soc
 [laserlolu]: https://raw.githubusercontent.com/wiki/bq/ciclop/images/electronics/laserlolu_SMD.png
 ![laserlolu SMD](https://bitbucket.org/repo/pj4EX6/images/3195761120-laserlolu%20SMD.png)
 
-Sources on [bitbucket repo](https://bitbucket.org/fmalpartida/laserlolu.)
+Sources on [bitbucket repo](https://bitbucket.org/fmalpartida/laserlolu)
 
+### contributions
 * Share your work! ;)
 * ...
 
