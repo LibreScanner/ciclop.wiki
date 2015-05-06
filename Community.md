@@ -41,6 +41,13 @@ Added by @exodous on Jan 23
 
 ![][pattern-holder]
 
+#### Shaft coupling
+
+Added by @KiraL91 on May 5 2015
+
+![][shaft-coupling]
+
 [motor-holder]: https://raw.githubusercontent.com/wiki/bq/ciclop/images/freecad/motor-holder.png
 [laser-holder]: https://raw.githubusercontent.com/wiki/bq/ciclop/images/freecad/laser-holder.png
 [pattern-holder]: https://raw.githubusercontent.com/wiki/bq/ciclop/images/freecad/pattern-holder.png
+[shaft-coupling]: http://imagizer.imageshack.us/v2/800x600q90/661/u6KvIQ.png
