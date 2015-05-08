@@ -53,10 +53,16 @@ Added by @KiraL91 on May 6 2015
 
 ![][disc-holder]
 
+#### Laser wireway
+
+Added by @KiraL91 on May 8 2015
+
+![][laser-wireway]
 
 
 [motor-holder]: https://raw.githubusercontent.com/wiki/bq/ciclop/images/freecad/motor-holder.png
 [laser-holder]: https://raw.githubusercontent.com/wiki/bq/ciclop/images/freecad/laser-holder.png
 [pattern-holder]: https://raw.githubusercontent.com/wiki/bq/ciclop/images/freecad/pattern-holder.png
 [shaft-coupling]: http://imagizer.imageshack.us/v2/800x600q90/661/u6KvIQ.png
-[disc-holder]: http://imagizer.imageshack.us/v2/800x600q90/540/TW9ZAI.png
+[disc-holder]: http://imagizer.imageshack.us/v2/800x600q90/540/12r0YW.png
+[laser-wireway]: http://imagizer.imageshack.us/v2/800x600q90/537/fsTCdp.png
