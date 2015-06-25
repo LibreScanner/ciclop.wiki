@@ -20,3 +20,12 @@ Related to this device, Horus, a complete desktop application for 3D scanning, h
 ## Videos
 
 [![Ciclop - Building Instructions](http://img.youtube.com/vi/VYQuiM_4nls/0.jpg)](http://www.youtube.com/watch?v=VYQuiM_4nls)
+
+## Production
+
+Factory files for production in our Witbox based factory
+
+* [STL Plates](https://raw.githubusercontent.com/wiki/bq/ciclop/production/stl-plates.zip)
+* [Profiles](https://raw.githubusercontent.com/wiki/bq/ciclop/production/profiles.zip)
+* [Gcodes](https://raw.githubusercontent.com/wiki/bq/ciclop/production/gcodes.zip)
+
