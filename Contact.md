@@ -6,7 +6,7 @@ The Ciclop Google Group is a good first stop for a general inquiry about Ciclop.
 
 ## GitHub
 
-[Ciclop issues](https://github.com/bq/ciclop/issues)
+[Ciclop issues](https://github.com/bqlabs/ciclop/issues)
 
 If you spot a bug, then please raise an issue in our main GitHub project; likewise if you have developed a cool new feature, improvement or migration in your Ciclop fork, then send us a pull request!
 
