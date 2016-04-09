@@ -21,13 +21,13 @@ Also we want to migrate all complete Ciclop design to FreeCAD in order to use Op
 
 We encourage you to colaborate ;)
 
-### Still missing
+### Missing parts
 
-camera-holder
+Camera holder
 
-bearing-clip
+Bearing clip
 
-pattern-surface
+Pattern surface
 
 ### Migrated parts
 
